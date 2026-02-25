@@ -1,12 +1,27 @@
-# Frontend
+# SmartQ Frontend
 
-Next.js application layer.
+Frontend is set up with Next.js + TypeScript and starts with authentication
+screens for SmartQ.
 
-Planned areas:
-- `src/app`: route-level UI
-- `src/features`: domain modules (auth, appointments, queue, analytics)
-- `src/components`: shared UI blocks
-- `src/lib`: API clients and common libraries
-- `tests`: unit, integration, and e2e test folders
+## Current scope
 
-Scaffold only. No feature implementation yet.
+- Home page (`/`)
+- Login page (`/login`)
+- Register page (`/register`)
+- Dashboard placeholder (`/dashboard`)
+- Frontend-only auth state using local storage (temporary until backend is ready)
+
+## Run locally
+
+```bash
+cd frontend
+pnpm install
+pnpm dev
+```
+
+Open `http://localhost:3000`.
+
+## Notes
+
+- Authentication persistence in this phase is mock and client-only.
+- Backend API integration will replace local storage logic later.
